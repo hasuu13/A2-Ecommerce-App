@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+*/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+
+# Expo
+.expo/
+dist/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (if any local DB files)
+*.db
+*.sqlite
+
+# Build outputs
+build/
+dist/
+*.tgz
+*.tar.gz
+
+# Logs
+logs
+*.log
