@@ -1,8 +1,8 @@
-# Root directory mein .gitignore file banayein
 echo "node_modules/
 package-lock.json
 .expo/
 android/
 ios/
 *.log
-.env" > .gitignore
+.env
+.DS_Store" > .gitignore
